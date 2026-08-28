@@ -9,6 +9,7 @@ This project simulates GPIO, UART, SPI, and I²C peripherals in C without requir
 The project uses simulated hardware registers to demonstrate how embedded peripheral drivers interact with control, status, data, and address registers.
 
 ## 🔧 Modules Implemented
+```text
 
 | Module   | Features                                                                  |
 |----------|---------------------------------------------------------------------------|
@@ -34,6 +35,7 @@ The project uses simulated hardware registers to demonstrate how embedded periph
 
 ## 📂 Project Structure
 
+```text
 Embedded-Communication-Simulation/
 │
 ├── main.c
@@ -57,9 +59,11 @@ Embedded-Communication-Simulation/
 ├── i2c.h
 ├── i2c_register.c
 └── i2c_register.h
+```
+````markdown
+## ▶️ Example Output
 
-▶️ Example Output
-
+```text
 GPIO:       
 DDRA=0
 PORTA=0
@@ -71,7 +75,6 @@ PINA=0x00
 after toggle: 
 PORTA=0x20
 
-
 UART:
 Baud Rate: 9600
 Status Register: 5
@@ -81,14 +84,12 @@ character transmitted: A
 Received = A
 String transmitted successfully
 
-
 SPI:
 SPI Initialized in Master Mode
 Slave Selected
 master received:0x3C
 slave receive:0xA5
 Slave Deselected
-
 
 I2C:
 I2C initialization
@@ -97,6 +98,8 @@ ACK Received
 Data Written: 0xA5
 Master received: 0xA5
 Stop condition Generated
+
+```
 
 ⚠️ Note
 This project is a software simulation intended to demonstrate embedded peripheral and communication concepts. It does not communicate with physical GPIO, UART, SPI, or I²C hardware.
